@@ -1,0 +1,89 @@
+<form action="{% url 'register' %}" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    
+    <label>Name:</label> 
+
+    <input type="text" placeholder="Enter Name" name="name" value="{{data.name}}">
+    <br>
+    <br>
+    {{msg}}
+    <label for="">Email</label>
+    <input type="email" placeholder="Enter email" name="email" value="{{data.email}}">
+    <br>
+    <br>
+
+    <label for="">Contact</label>
+    <input type="number" placeholder="Enter contact number" name="contact" value="{{data.contact}}">
+    <br>
+    <br>
+
+    {{pmsg}}
+    
+
+                    <!-- Password -->
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" name="password" placeholder="Enter password">
+                    </div>
+<br>
+
+                    <!--Confirm Password -->
+                    <div class="mb-3">
+                        <label class="form-label">Confirm Password</label>
+                        <input type="password" class="form-control" name="cpassword" placeholder="Enter Confirm password">
+                    </div>
+    
+    <br>
+    <label for="">Profile photo</label>
+    <input type="file" accept=".png,.jpg" name="photo" id="">
+    <br>
+    <br>
+    <label for="">Audio</label>
+    <input type="file"  name="audio" accept=".mp3" id="">
+    <br>
+    <br>
+
+    <label for="">Video</label>
+    <input type="file"  name="video" accept=".mp4" id="">
+    <br>
+    <br>
+    <label for="">Resume</label>
+    <input type="file"  name="resume" accept=".pdf" id="">
+    <br>
+    <br>
+Gender:
+
+    <input type="radio"  name="gender" value="Male">male
+    <input type="radio"  name="gender" value="Famele">female
+    <label for="">Gender</label><br>
+    <br>
+
+
+Qualification  :
+    <input type="checkbox"  name="qualification" value="10th">10th
+
+    <input type="checkbox"  name="qualification" value="12th">12th
+    <input type="checkbox"  name="qualification" value="UG">UG
+    <input type="checkbox"  name="qualification" value="PG">PG
+
+    <br><br>
+
+    select state:
+    <select name="state" id="">
+        <option value="">select state</option>
+        <option value="M.P">M.P</option>
+        <option value="U.P">UP</option>
+        <option value="BIHAR">BIHAR</option>
+        <option value="MAHARASHTA">MAHARASHTA</option>
+    </select>
+    
+
+    <br>
+    <br>
+<input type="submit" value="register">
+    
+
+</form>
+
+
+
